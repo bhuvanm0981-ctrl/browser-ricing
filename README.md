@@ -1,4 +1,15 @@
-# browser-ricing
+# browser-ricing — Firefox Neovim
+
+**Vim-style modal browsing for Firefox/Zen on Arch + Hyprland:** NORMAL /
+INSERT / VISUAL / HINT / COMMAND modes, `<Space>` leader with which-key,
+fuzzy pickers for buffers/history/bookmarks/downloads, link hints,
+zero-chrome `userChrome.css`, and a native-messaging bridge to Hyprland.
+Built for LazyVim muscle memory; keyboard-first, mouse optional.
+
+> Status, honestly: extension v1.0.1, **Manifest V2 today** (MV3 migration
+> tracked in issue #3), acceptance coverage is partial (~8 of 50 criteria
+> genuinely asserted — see [`STATUS.md`](STATUS.md)). Personal project,
+> MIT licensed, contributions welcome.
 
 Two projects in one repo: a Firefox capability audit and the Firefox-Neovim
 environment it led to.
@@ -43,8 +54,17 @@ gitignored); publish via GitHub Releases if this is ever shipped.
 Screenshots and the vendored Firefox research schemas likewise live on
 rubait's PC, not in git.
 
-MV2→MV3 migration is scheduled before Firefox deprecates MV2 (tracked in
-GitHub issues); the extension is still MV2 today.
+MV2→MV3 migration is scheduled before Firefox deprecates MV2 (issue #3);
+the extension is still MV2 today.
+
+## Contributing
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md). Good first issues are labelled;
+`firefox-audit/` is frozen history, `firefox-neovim/` is where work happens.
+
+## License
+
+[MIT](LICENSE) © 2026 rubait.
 
 ## Roadmap
 
